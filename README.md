@@ -1,88 +1,56 @@
-# Gurgaon Real Estate Project
+# 🏠 Gurgaon Real Estate Market Analysis Using Python
 
-A small Python project for exploring and analyzing real-estate data for Gurgaon, India. The repository contains a script for processing property data and a sample data file (data.csv) used by the script.
+## 📌 Project Overview
+This project focuses on analyzing the Gurgaon real estate market using Python. The objective is to explore property listings, understand pricing patterns, compare localities, and identify factors affecting property prices.
 
----
+## 🎯 Project Objectives
+- Identify the costliest properties.
+- Analyze average property prices across localities.
+- Compare ready-to-move and under-construction properties.
+- Examine RERA approval and property pricing.
+- Understand the relationship between property area and price.
+- Compare builders and BHK configurations.
 
-## Contents
+## 🛠️ Tools & Technologies
+- Python
+- Pandas – Data Cleaning and Manipulation
+- Matplotlib – Data Visualization
+- Seaborn – Statistical Visualization
 
-- `Gurgaon-RealEstate-pro.py` — Main Python script for data processing / analysis.
-- `data.csv` — Sample dataset used by the script (CSV).
-- `.gitignore`, `.gitattributes` — Git configuration files.
+## 🔍 Key Analysis
+The project answers 10 analytical questions related to:
+1. Highest-priced property.
+2. Highest average property price by locality.
+3. Highest average price per square foot.
+4. Property status and average pricing.
+5. RERA approval and property pricing.
+6. Area versus property price.
+7. BHK configuration and price per square foot.
+8. Property type and average pricing.
+9. Builder-wise price comparison.
+10. Area versus price per square foot.
 
-## Purpose
+## 📂 Project Files
+- `Gurgaon-RealEstate-pro.py` – Python analysis script.
+- `data.csv` – Dataset.
+- `Gurgaon_Real_Estate_Market_Analysis_1.pptx` – Project presentation.
 
-This project demonstrates basic data processing and analysis workflows for a local real-estate dataset. It can be used as a starting point to:
+## ▶️ How to Run
+1. Clone this repository.
+2. Install the required Python libraries.
+3. Run the Python script.
 
-- Clean and transform real-estate listings
-- Generate simple reports or visualizations
-- Prototype machine learning models for price prediction or classification
-
-## Requirements
-
-- Python 3.8 or newer
-- Recommended: Create and use a virtual environment to keep dependencies isolated
-
-There is no requirements.txt in the repository. If the script uses third-party packages, install them with pip. Example:
-
-python -m venv venv
-venv\Scripts\activate
-pip install pandas matplotlib scikit-learn
-
-(Adjust packages above according to the actual imports used in `Gurgaon-RealEstate-pro.py`.)
-
-## Usage
-
-1. Make sure Python is installed and a virtual environment is active (recommended).
-2. Place or verify `data.csv` is present at the repository root. The script expects data in CSV format.
-3. Run the main script from the repository root:
-
+```bash
+pip install pandas matplotlib seaborn
 python Gurgaon-RealEstate-pro.py
+```
 
-4. Review the script's console output or any generated files (plots, reports). If the script accepts command-line options, run:
+## 📊 Project Presentation
+The PowerPoint presentation explaining the analytical questions and findings is available in this repository.
 
-python Gurgaon-RealEstate-pro.py --help
+## 👨‍💻 Author
+Vivek Singh
 
-to see available flags (if implemented).
+Aspiring Data Analyst
 
-## Dataset
-
-- `data.csv` should contain columns relevant to real-estate listings such as price, area, location, number of bedrooms, property type, etc. If using real data, ensure any sensitive personal information is removed before committing.
-
-## Recommended Improvements
-
-- Add a `requirements.txt` or `pyproject.toml` to lock dependencies
-- Add argument parsing (argparse) for input/output paths and options
-- Add unit tests for data-cleaning functions
-- Add Jupyter notebooks for interactive exploration and visualization
-- Add logging and better error handling
-
-## Development
-
-- Clone the repository and create a virtual environment as shown above
-- Run the script and iterate on `Gurgaon-RealEstate-pro.py`
-- If adding dependencies, update `requirements.txt` (create one)
-
-## Contributing
-
-All contributions are welcome. Suggested workflow:
-
-1. Fork the repository
-2. Create a feature branch for your change
-3. Open a pull request describing the change and the reasoning
-
-Please avoid committing sensitive data (for example, personally-identifying information in data.csv).
-
-## License
-
-Specify a license for the project (for example, MIT). If no license is included, the default is that others have no rights to reuse the code. Example to add to this repo:
-
-LICENSE (MIT)
-
-## Contact
-
-For questions or help, open an issue in this repository or contact the maintainer.
-
----
-
-(Automatically generated README. Edit to add project-specific details such as exact dependencies, script options, and license.)
+[GitHub Profile](https://github.com/viveksingh25-py)
